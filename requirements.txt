@@ -1,0 +1,11 @@
+fastapi==0.121.1
+uvicorn[standard]==0.38.0
+SQLAlchemy==2.0.44
+pydantic==2.12.4
+grpcio==1.66.2
+grpcio-tools==1.66.2
+grpcio-reflection==1.66.2
+protobuf==5.29.0
+typing-extensions>=4.12.2
+locust==2.42.6
+python-dotenv==1.2.1
